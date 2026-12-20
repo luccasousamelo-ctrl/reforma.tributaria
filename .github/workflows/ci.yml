@@ -9,7 +9,7 @@ on:
 jobs:
   quality:
     name: Lint, syntax & e2e
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright não suporta o ubuntu 26.04 (ubuntu-latest)
     defaults:
       run:
         working-directory: server
