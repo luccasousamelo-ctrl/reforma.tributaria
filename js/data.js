@@ -2,7 +2,8 @@
 // CST conforme IT RT 2025.002 - Informe Técnico oficial
 // CClassTrib: código de 6 dígitos da classificação tributária oficial
 // Alíquotas de teste 2026: CBS 0,9% + IBS 0,1% = 1,00%
-// Alíquotas de referência final: CBS 8,8% + IBS 17,7% = 26,5%
+// 2027-2028: CBS 10,4% (referência 10,5% - Res. Senado 61/2026, menos 0,1 p.p.) + IBS 0,1%
+// Regime pleno (2033), estimativa antiga da Fazenda: CBS 8,8% + IBS 17,7% = 26,5%
 //
 // CST 000 = Tributação integral
 // CST 200 = Alíquota reduzida (100%=zero, 60%, 40%, 30%)
